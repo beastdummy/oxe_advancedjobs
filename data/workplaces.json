@@ -1,0 +1,31 @@
+{
+  "default": {
+    "id": "default",
+    "label": "Default Workplace",
+    "group": "unemployed",
+    "features": {
+      "bossmenu": true,
+      "stashes": true,
+      "applications": true,
+      "board": true,
+      "clothing": true
+    },
+    "stashes": [
+      {
+        "id": "default_shared_stash",
+        "label": "Default Shared Stash",
+        "slots": 50,
+        "maxWeight": 200000,
+        "owner": false,
+        "groups": {
+          "unemployed": 0
+        }
+      }
+    ],
+    "wardrobe": {
+      "enabled": true,
+      "room": "default_workwear",
+      "outfits": []
+    }
+  }
+}
